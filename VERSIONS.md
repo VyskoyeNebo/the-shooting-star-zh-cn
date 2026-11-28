@@ -4,12 +4,15 @@
 
 原模组作者：**rimuru.dev**。本仓库维护者仅整理和发布非官方汉化，原作权利归原作者。
 
-范围：2026-11-20 从原作者发布列表核对的全部 **74 个公开文件**，对应 **31 个发布名称（含热修复）**。同名文件以 CurseForge 文件 ID 区分。
+范围：2026-11-28 从原作者发布列表核对的全部 **77 个公开文件**，对应 **32 个发布名称（含热修复）**。同名文件以 CurseForge 文件 ID 区分。
 
 表中加载器与游戏版本来自 JAR 包内声明。应同时匹配加载器和 Minecraft 版本。NeoForge 1.20.1 属于旧版分支，与 NeoForge 21.x 不同。
 
 | 作者发布名称 | 原文件 ID | 包内支持的组合 | RimuLib 要求 | 下载 | 原始发布页 |
 | --- | --- | --- | --- | --- | --- |
+| 1.6.1 [Fabric] | 9857953 | Fabric：1.20.1、1.21.1、1.21.11、26.3 | `^1.3.1` | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857953-zh-cn/the-shooting-star-demo-1.6.1-fabric--cf9857953--zh_cn.jar) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9857953) |
+| 1.6.1 [Forge] | 9857903 | Forge：1.20.1、1.21.1 | `[1.3.1,2.0)` | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857903-zh-cn/the-shooting-star-demo-1.6.1-forge--cf9857903--zh_cn.jar) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9857903) |
+| 1.6.1 [NeoForge] | 9857895 | NeoForge：1.20.1、1.21.1 | `[1.3.1,2.0)` | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857895-zh-cn/the-shooting-star-demo-1.6.1-neoforge--cf9857895--zh_cn.jar) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9857895) |
 | 1.6.0 [NeoForge] | 9677111 | NeoForge：1.20.1、1.21.1 | `[1.3.0,2.0)` | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9677111-zh-cn/the-shooting-star-demo-1.6.0-neo--cf9677111--zh_cn.jar) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9677111) |
 | 1.6.0 [Forge] | 9676949 | Forge：1.20.1、1.21.1 | `[1.3.0,2.0)` | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9676949-zh-cn/the-shooting-star-demo-1.6.0-forge--cf9676949--zh_cn.jar) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9676949) |
 | 1.6.0 [Fabric] | 9676941 | Fabric：1.20.1、1.21.1、1.21.11、26.3 | `^1.2.2`<br>`^1.3.0` | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9676941-zh-cn/the-shooting-star-demo-1.6.0-fabric--cf9676941--zh_cn.jar) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9676941) |

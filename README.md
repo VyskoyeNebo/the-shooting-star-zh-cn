@@ -4,19 +4,19 @@
 
 > 全部汉化由 Codex 制作。若汉化有语法问题，请找 OpenAI。
 
-覆盖截至 **2026-11-20** 原作者发布列表公开列出的全部 **74 个文件**，对应 **31 个发布名称（含热修复）**，从 **1.0.2A 到 1.6.0**。
+覆盖截至 **2026-11-28** 原作者发布列表公开列出的全部 **77 个文件**，对应 **32 个发布名称（含热修复）**，从 **1.0.2A 到 1.6.1**。
 
 **[全部版本下载表](VERSIONS.md)** · **[历史版本合集](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/tag/all-versions-2026-11-01)** · **[SHA-256 校验](SHA256SUMS-ALL.txt)**
 
-## 1.6.0 快速下载
+## 1.6.1 快速下载
 
 | 加载器 | 游戏版本（包内声明） | 下载 |
 | --- | --- | --- |
-| Fabric | 1.20.1、1.21.1、1.21.11、26.3 | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9676941-zh-cn/the-shooting-star-demo-1.6.0-fabric--cf9676941--zh_cn.jar) |
-| Forge | 1.20.1、1.21.1 | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9676949-zh-cn/the-shooting-star-demo-1.6.0-forge--cf9676949--zh_cn.jar) |
-| NeoForge | 1.20.1、1.21.1 | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9677111-zh-cn/the-shooting-star-demo-1.6.0-neo--cf9677111--zh_cn.jar) |
+| Fabric | 1.20.1、1.21.1、1.21.11、26.3 | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857953-zh-cn/the-shooting-star-demo-1.6.1-fabric--cf9857953--zh_cn.jar) |
+| Forge | 1.20.1、1.21.1 | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857903-zh-cn/the-shooting-star-demo-1.6.1-forge--cf9857903--zh_cn.jar) |
+| NeoForge | 1.20.1、1.21.1 | [汉化 JAR](https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857895-zh-cn/the-shooting-star-demo-1.6.1-neoforge--cf9857895--zh_cn.jar) |
 
-1.6.0 需要相同加载器的 **RimuLib 1.3.0+**，Forge/NeoForge 包声明的范围为 `[1.3.0,2.0)`。Fabric 分支还需对应游戏版本的 Fabric API。请以包内依赖声明为准。
+1.6.1 需要相同加载器的 **RimuLib 1.3.1+**，Forge/NeoForge 包声明的范围为 `[1.3.1,2.0)`。Fabric 分支还需对应游戏版本的 Fabric API。请以包内依赖声明为准。
 
 ## 安装
 
@@ -41,13 +41,13 @@
 
 ## 验证情况
 
-全部 **74/74** 文件已完成压缩包完整性、JSON/TOML、语言键覆盖和格式占位符检查。包括内置包，共检查 **182** 个 JAR 归档，反汇编检查 **3702** 个修改的类，并在 Java 虚拟机上验证 **8536** 个中文文本调用点。
+全部 **77/77** 文件已完成压缩包完整性、JSON/TOML、语言键覆盖和格式占位符检查。包括内置包，共检查 **189** 个 JAR 归档，反汇编检查 **3918** 个修改的类，并在 Java 虚拟机上验证 **10376** 个中文文本调用点。
 
 **尚未逐版本进入 Minecraft 实测。** 具体原始文件、原始及汉化 SHA-256、包内加载声明、检查统计见 [versions.json](versions.json)。
 
 ## 仓库内容
 
-- `VERSIONS.md`：全部 74 个文件的下载、兼容组合与原始发布页。
+- `VERSIONS.md`：全部 77 个文件的下载、兼容组合与原始发布页。
 - `versions.json`：逐包来源、校验和、依赖与验证统计。
 - `translations/archive/<CurseForge 文件 ID>/`：逐包、逐内置游戏版本的中文语言资源。
 - `translations/rimulib/zh_cn.json`：共用菜单中文资源。

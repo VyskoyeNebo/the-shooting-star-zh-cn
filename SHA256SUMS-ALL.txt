@@ -72,3 +72,6 @@ f27e78a09a5fceb60c00fa969b4ea9236c1b165330ab044ff833cdeeaab9c8d4  the-shooting-s
 0536775315779e174f2c98bacc37f8268689cb37b98535718e76436b00af483a  the-shooting-star-demo-1.6.0-fabric--cf9676941--zh_cn.jar
 ace3079aac29f748b80ff90d8f86e4cfde07907d6a0dca1e777ef721b681b095  the-shooting-star-demo-1.6.0-forge--cf9676949--zh_cn.jar
 001fa070731376419f31f13728bc640f1bdf815b3bf09d4382065245f3dd10c0  the-shooting-star-demo-1.6.0-neo--cf9677111--zh_cn.jar
+009553ed9f1a50ccea42534f29b6256319b205a62b9081aa204a2d92c1eadeea  the-shooting-star-demo-1.6.1-fabric--cf9857953--zh_cn.jar
+18d051529602bbf1aadb7246e60f90c218ea3f122fe8d9c84bbcd10b96e64e23  the-shooting-star-demo-1.6.1-forge--cf9857903--zh_cn.jar
+27b7f80796cab350779b5565b7e5ab0c39ee6df512ad6743ecb412edc6435018  the-shooting-star-demo-1.6.1-neoforge--cf9857895--zh_cn.jar

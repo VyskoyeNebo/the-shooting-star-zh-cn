@@ -5,16 +5,547 @@
   "translation_notice": "全部汉化由 Codex 制作。若汉化有语法问题，请找 OpenAI。",
   "source_project": "https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo",
   "summary": {
-    "snapshot_date": "2026-11-20",
-    "source_file_count": 74,
-    "published_release_labels": 31,
-    "archives_verified": 182,
-    "changed_classes_verified": 3702,
-    "jvm_text_sites_verified": 8536,
-    "output_bytes": 2007119058,
+    "snapshot_date": "2026-11-28",
+    "source_file_count": 77,
+    "published_release_labels": 32,
+    "archives_verified": 189,
+    "changed_classes_verified": 3918,
+    "jvm_text_sites_verified": 10376,
+    "output_bytes": 2118897329,
     "all_in_game_tested": false
   },
   "files": [
+    {
+      "id": 9857953,
+      "displayName": "1.6.1 [Fabric]",
+      "fileName": "the-shooting-star-demo-1.6.1-fabric.jar",
+      "fileLength": 39187527,
+      "dateCreated": "2026-11-27T23:15:17.77Z",
+      "gameVersions": [
+        "Client",
+        "Fabric",
+        "1.20.1",
+        "1.21.1",
+        "Server",
+        "1.21.11",
+        "26.3"
+      ],
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9857953",
+      "download_url": "https://edge.forgecdn.net/files/9857/953/the-shooting-star-demo-1.6.1-fabric.jar",
+      "sha256": "e96e5c1b8f3f1a2ee1b65bdb41253adda776c969c1929288a72079ab9496dc37",
+      "translated_filename": "the-shooting-star-demo-1.6.1-fabric--cf9857953--zh_cn.jar",
+      "translated_sha256": "009553ed9f1a50ccea42534f29b6256319b205a62b9081aa204a2d92c1eadeea",
+      "translated_size": 39476930,
+      "nodes": [
+        {
+          "path": "::META-INF/jars/the-shooting-star-demo-1.6.1-demo+mc1.20.1.jar",
+          "languages": {
+            "assets/shooting_star_demo/lang/zh_cn.json": 254,
+            "assets/rimulib/lang/zh_cn.json": 87
+          },
+          "changed_classes": 27,
+          "hardcoded_replacements": 291,
+          "constant_sites": 195,
+          "jvm_tested_sites": 229,
+          "preserved_vector_title_classes": 1,
+          "original_metadata": {
+            "fabric.mod.json": {
+              "schemaVersion": 1,
+              "id": "shooting_star_demo",
+              "version": "1.6.1-demo+mc1.20.1",
+              "name": "The Shooting Star (Demo)",
+              "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia. Demo made by tiktok.com/@rimuru.dev - All rights reserved.",
+              "authors": [
+                "rimuru.dev"
+              ],
+              "environment": "*",
+              "entrypoints": {
+                "main": [
+                  "cyou.rimuru.shootingstardemo.ShootingStarDemo"
+                ],
+                "client": [
+                  "cyou.rimuru.shootingstardemo.client.ShootingStarDemoClient"
+                ]
+              },
+              "depends": {
+                "rimulib": "^1.3.1",
+                "fabricloader": ">=0.15.0",
+                "minecraft": "~1.20.1",
+                "java": ">=17",
+                "fabric-api": "*"
+              },
+              "mixins": [
+                "shooting_star_demo.mixins.json",
+                {
+                  "config": "shooting_star_demo.client.mixins.json",
+                  "environment": "client"
+                }
+              ],
+              "icon": "assets/shooting_star_demo/icon.png",
+              "contact": {
+                "homepage": "https://www.tiktok.com/@rimuru.dev"
+              },
+              "license": "All-Rights-Reserved"
+            }
+          }
+        },
+        {
+          "path": "::META-INF/jars/the-shooting-star-demo-1.6.1-demo+mc1.21.1.jar",
+          "languages": {
+            "assets/shooting_star_demo/lang/zh_cn.json": 254,
+            "assets/rimulib/lang/zh_cn.json": 87
+          },
+          "changed_classes": 27,
+          "hardcoded_replacements": 291,
+          "constant_sites": 195,
+          "jvm_tested_sites": 229,
+          "preserved_vector_title_classes": 1,
+          "original_metadata": {
+            "fabric.mod.json": {
+              "schemaVersion": 1,
+              "id": "shooting_star_demo",
+              "version": "1.6.1-demo+mc1.21.1",
+              "name": "The Shooting Star (Demo)",
+              "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia. Demo made by tiktok.com/@rimuru.dev - All rights reserved.",
+              "authors": [
+                "rimuru.dev"
+              ],
+              "environment": "*",
+              "entrypoints": {
+                "main": [
+                  "cyou.rimuru.shootingstardemo.ShootingStarDemo"
+                ],
+                "client": [
+                  "cyou.rimuru.shootingstardemo.client.ShootingStarDemoClient"
+                ]
+              },
+              "depends": {
+                "rimulib": "^1.3.1",
+                "fabricloader": ">=0.15.0",
+                "minecraft": "1.21.1",
+                "java": ">=21",
+                "fabric-api": "*"
+              },
+              "mixins": [
+                "shooting_star_demo.mixins.json",
+                {
+                  "config": "shooting_star_demo.client.mixins.json",
+                  "environment": "client"
+                }
+              ],
+              "icon": "assets/shooting_star_demo/icon.png",
+              "contact": {
+                "homepage": "https://www.tiktok.com/@rimuru.dev"
+              },
+              "license": "All-Rights-Reserved"
+            }
+          }
+        },
+        {
+          "path": "::META-INF/jars/the-shooting-star-demo-1.6.1-demo+mc1.21.11.jar",
+          "languages": {
+            "assets/shooting_star_demo/lang/zh_cn.json": 256,
+            "assets/rimulib/lang/zh_cn.json": 87
+          },
+          "changed_classes": 27,
+          "hardcoded_replacements": 291,
+          "constant_sites": 195,
+          "jvm_tested_sites": 229,
+          "preserved_vector_title_classes": 1,
+          "original_metadata": {
+            "fabric.mod.json": {
+              "schemaVersion": 1,
+              "id": "shooting_star_demo",
+              "version": "1.6.1-demo+mc1.21.11",
+              "name": "The Shooting Star (Demo)",
+              "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia. Demo made by tiktok.com/@rimuru.dev - All rights reserved.",
+              "authors": [
+                "rimuru.dev"
+              ],
+              "environment": "*",
+              "entrypoints": {
+                "main": [
+                  "cyou.rimuru.shootingstardemo.ShootingStarDemo"
+                ],
+                "client": [
+                  "cyou.rimuru.shootingstardemo.client.ShootingStarDemoClient"
+                ]
+              },
+              "depends": {
+                "rimulib": "^1.3.1",
+                "fabricloader": ">=0.17.0",
+                "minecraft": "~1.21.11",
+                "java": ">=21",
+                "fabric-api": "*"
+              },
+              "mixins": [
+                "shooting_star_demo.mixins.json",
+                {
+                  "config": "shooting_star_demo.client.mixins.json",
+                  "environment": "client"
+                }
+              ],
+              "icon": "assets/shooting_star_demo/icon.png",
+              "contact": {
+                "homepage": "https://www.tiktok.com/@rimuru.dev"
+              },
+              "license": "All-Rights-Reserved"
+            }
+          }
+        },
+        {
+          "path": "::META-INF/jars/the-shooting-star-demo-1.6.1-demo+mc26.3.jar",
+          "languages": {
+            "assets/shooting_star_demo/lang/zh_cn.json": 256,
+            "assets/rimulib/lang/zh_cn.json": 87
+          },
+          "changed_classes": 27,
+          "hardcoded_replacements": 291,
+          "constant_sites": 195,
+          "jvm_tested_sites": 229,
+          "preserved_vector_title_classes": 1,
+          "original_metadata": {
+            "fabric.mod.json": {
+              "schemaVersion": 1,
+              "id": "shooting_star_demo",
+              "version": "1.6.1-demo+mc26.3",
+              "name": "The Shooting Star (Demo)",
+              "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia. Demo made by tiktok.com/@rimuru.dev - All rights reserved.",
+              "authors": [
+                "rimuru.dev"
+              ],
+              "environment": "*",
+              "entrypoints": {
+                "main": [
+                  "cyou.rimuru.shootingstardemo.ShootingStarDemo"
+                ],
+                "client": [
+                  "cyou.rimuru.shootingstardemo.client.ShootingStarDemoClient"
+                ]
+              },
+              "depends": {
+                "rimulib": "^1.3.1",
+                "fabricloader": ">=0.17.0",
+                "minecraft": "~26.3",
+                "java": ">=25",
+                "fabric-api": "*"
+              },
+              "mixins": [
+                "shooting_star_demo.mixins.json",
+                {
+                  "config": "shooting_star_demo.client.mixins.json",
+                  "environment": "client"
+                }
+              ],
+              "accessWidener": "shooting_star_demo.accesswidener",
+              "icon": "assets/shooting_star_demo/icon.png",
+              "contact": {
+                "homepage": "https://www.tiktok.com/@rimuru.dev"
+              },
+              "license": "All-Rights-Reserved"
+            }
+          }
+        },
+        {
+          "path": "",
+          "languages": {},
+          "changed_classes": 0,
+          "hardcoded_replacements": 0,
+          "constant_sites": 0,
+          "jvm_tested_sites": 0,
+          "preserved_vector_title_classes": 0,
+          "original_metadata": {
+            "fabric.mod.json": {
+              "schemaVersion": 1,
+              "id": "shooting_star_demo_multi",
+              "version": "1.6.1-demo",
+              "name": "The Shooting Star (Demo)",
+              "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia. Demo made by tiktok.com/@rimuru.dev - All rights reserved.",
+              "authors": [
+                "rimuru.dev"
+              ],
+              "contact": {
+                "homepage": "https://www.tiktok.com/@rimuru.dev"
+              },
+              "license": "All-Rights-Reserved",
+              "icon": "shooting_star_demo_multi.png",
+              "environment": "*",
+              "jars": [
+                {
+                  "file": "META-INF/jars/the-shooting-star-demo-1.6.1-demo+mc26.3.jar"
+                },
+                {
+                  "file": "META-INF/jars/the-shooting-star-demo-1.6.1-demo+mc1.21.11.jar"
+                },
+                {
+                  "file": "META-INF/jars/the-shooting-star-demo-1.6.1-demo+mc1.21.1.jar"
+                },
+                {
+                  "file": "META-INF/jars/the-shooting-star-demo-1.6.1-demo+mc1.20.1.jar"
+                }
+              ],
+              "depends": {
+                "rimulib": "^1.3.1",
+                "fabricloader": ">=0.15.0",
+                "minecraft": [
+                  "~1.20.1",
+                  "1.21.1",
+                  "~1.21.11",
+                  "~26.3"
+                ],
+                "java": ">=17",
+                "fabric-api": "*",
+                "shooting_star_demo": "*"
+              }
+            }
+          }
+        }
+      ],
+      "checks_passed": true,
+      "in_game_tested": false,
+      "packaged_support": {
+        "Fabric": [
+          "1.20.1",
+          "1.21.1",
+          "1.21.11",
+          "26.3"
+        ]
+      },
+      "rimulib_constraints": [
+        "^1.3.1"
+      ],
+      "requires_fabric_api": true,
+      "translated_download_url": "https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857953-zh-cn/the-shooting-star-demo-1.6.1-fabric--cf9857953--zh_cn.jar",
+      "release_tag": "cf-9857953-zh-cn"
+    },
+    {
+      "id": 9857903,
+      "displayName": "1.6.1 [Forge]",
+      "fileName": "the-shooting-star-demo-1.6.1-forge.jar",
+      "fileLength": 35921126,
+      "dateCreated": "2026-11-27T23:11:57.687Z",
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "1.21.1",
+        "Server"
+      ],
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9857903",
+      "download_url": "https://edge.forgecdn.net/files/9857/903/the-shooting-star-demo-1.6.1-forge.jar",
+      "sha256": "65f00b6b38eebecede76f6cad17b12001a877ab2564b782fc41a740bbd18de44",
+      "translated_filename": "the-shooting-star-demo-1.6.1-forge--cf9857903--zh_cn.jar",
+      "translated_sha256": "18d051529602bbf1aadb7246e60f90c218ea3f122fe8d9c84bbcd10b96e64e23",
+      "translated_size": 36151197,
+      "nodes": [
+        {
+          "path": "",
+          "languages": {
+            "assets/shooting_star_demo/lang/zh_cn.json": 254,
+            "assets/rimulib/lang/zh_cn.json": 87
+          },
+          "changed_classes": 54,
+          "hardcoded_replacements": 582,
+          "constant_sites": 394,
+          "jvm_tested_sites": 462,
+          "preserved_vector_title_classes": 2,
+          "original_metadata": {
+            "META-INF/mods.toml": {
+              "modLoader": "javafml",
+              "loaderVersion": "[47,)",
+              "license": "All Rights Reserved",
+              "mods": [
+                {
+                  "modId": "shooting_star_demo",
+                  "version": "1.6.1-demo",
+                  "displayName": "The Shooting Star (Demo)",
+                  "authors": "rimuru.dev",
+                  "displayURL": "https://www.tiktok.com/@rimuru.dev",
+                  "logoFile": "shooting_star_demo_icon.png",
+                  "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia.\nDemo made by tiktok.com/@rimuru.dev - All rights reserved.\n"
+                }
+              ],
+              "dependencies": {
+                "shooting_star_demo": [
+                  {
+                    "modId": "forge",
+                    "mandatory": true,
+                    "versionRange": "[47.1,)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "minecraft",
+                    "mandatory": true,
+                    "versionRange": "[1.20.1,1.20.2),[1.21.1,1.21.2)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "rimulib",
+                    "mandatory": true,
+                    "versionRange": "[1.3.1,2.0)",
+                    "ordering": "AFTER",
+                    "side": "BOTH"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "checks_passed": true,
+      "in_game_tested": false,
+      "packaged_support": {
+        "Forge": [
+          "1.20.1",
+          "1.21.1"
+        ]
+      },
+      "rimulib_constraints": [
+        "[1.3.1,2.0)"
+      ],
+      "requires_fabric_api": false,
+      "translated_download_url": "https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857903-zh-cn/the-shooting-star-demo-1.6.1-forge--cf9857903--zh_cn.jar",
+      "release_tag": "cf-9857903-zh-cn"
+    },
+    {
+      "id": 9857895,
+      "displayName": "1.6.1 [NeoForge]",
+      "fileName": "the-shooting-star-demo-1.6.1-neoforge.jar",
+      "fileLength": 35920071,
+      "dateCreated": "2026-11-27T23:11:11.463Z",
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "1.21.1",
+        "NeoForge",
+        "Server"
+      ],
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/9857895",
+      "download_url": "https://edge.forgecdn.net/files/9857/895/the-shooting-star-demo-1.6.1-neoforge.jar",
+      "sha256": "1a9ad99080cf88cbabe841fd2edfcab6ae76171b5fd73b30081bfaa245c59a5c",
+      "translated_filename": "the-shooting-star-demo-1.6.1-neoforge--cf9857895--zh_cn.jar",
+      "translated_sha256": "27b7f80796cab350779b5565b7e5ab0c39ee6df512ad6743ecb412edc6435018",
+      "translated_size": 36150144,
+      "nodes": [
+        {
+          "path": "",
+          "languages": {
+            "assets/shooting_star_demo/lang/zh_cn.json": 254,
+            "assets/rimulib/lang/zh_cn.json": 87
+          },
+          "changed_classes": 54,
+          "hardcoded_replacements": 582,
+          "constant_sites": 394,
+          "jvm_tested_sites": 462,
+          "preserved_vector_title_classes": 2,
+          "original_metadata": {
+            "META-INF/mods.toml": {
+              "modLoader": "javafml",
+              "loaderVersion": "[47,)",
+              "license": "All Rights Reserved",
+              "mods": [
+                {
+                  "modId": "shooting_star_demo",
+                  "version": "1.6.1-demo",
+                  "displayName": "The Shooting Star (Demo)",
+                  "authors": "rimuru.dev",
+                  "displayURL": "https://www.tiktok.com/@rimuru.dev",
+                  "logoFile": "shooting_star_demo_icon.png",
+                  "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia.\nDemo made by tiktok.com/@rimuru.dev - All rights reserved.\n"
+                }
+              ],
+              "dependencies": {
+                "shooting_star_demo": [
+                  {
+                    "modId": "forge",
+                    "mandatory": true,
+                    "versionRange": "[47.1,)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "minecraft",
+                    "mandatory": true,
+                    "versionRange": "[1.20.1,1.20.2)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "rimulib",
+                    "mandatory": true,
+                    "versionRange": "[1.3.1,2.0)",
+                    "ordering": "AFTER",
+                    "side": "BOTH"
+                  }
+                ]
+              }
+            },
+            "META-INF/neoforge.mods.toml": {
+              "modLoader": "javafml",
+              "loaderVersion": "[4,)",
+              "license": "All Rights Reserved",
+              "mods": [
+                {
+                  "modId": "shooting_star_demo",
+                  "version": "1.6.1-demo",
+                  "displayName": "The Shooting Star (Demo)",
+                  "authors": "rimuru.dev",
+                  "displayURL": "https://www.tiktok.com/@rimuru.dev",
+                  "logoFile": "shooting_star_demo_icon.png",
+                  "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia.\nDemo made by tiktok.com/@rimuru.dev - All rights reserved.\n"
+                }
+              ],
+              "mixins": [
+                {
+                  "config": "shooting_star_demo.mc1211.mixins.json"
+                }
+              ],
+              "dependencies": {
+                "shooting_star_demo": [
+                  {
+                    "modId": "neoforge",
+                    "type": "required",
+                    "versionRange": "[21.1,)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "minecraft",
+                    "type": "required",
+                    "versionRange": "[1.21.1,1.21.2)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "rimulib",
+                    "type": "required",
+                    "versionRange": "[1.3.1,2.0)",
+                    "ordering": "AFTER",
+                    "side": "BOTH"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "checks_passed": true,
+      "in_game_tested": false,
+      "packaged_support": {
+        "NeoForge": [
+          "1.20.1",
+          "1.21.1"
+        ]
+      },
+      "rimulib_constraints": [
+        "[1.3.1,2.0)"
+      ],
+      "requires_fabric_api": false,
+      "translated_download_url": "https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-9857895-zh-cn/the-shooting-star-demo-1.6.1-neoforge--cf9857895--zh_cn.jar",
+      "release_tag": "cf-9857895-zh-cn"
+    },
     {
       "id": 9677111,
       "displayName": "1.6.0 [NeoForge]",
