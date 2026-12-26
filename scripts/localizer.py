@@ -47,6 +47,14 @@ def localize_class(original, cf, helpers):
     changes = []
 
     def translated(old):
+        # These language labels also occur as configuration values or shared
+        # fragments. Only translate their reviewed presentation contexts.
+        if old == 'auto':
+            return None
+        if old in {'lit', 'dark'} and "'s Skill Tree · " not in all_text:
+            return None
+        if old in {' to ', ' from '} and not any("'s Skill Tree is back to the start." in s for s in all_text):
+            return None
         if old not in DICTIONARY:
             return None
         if enum and re.fullmatch(r'[A-Z][A-Z0-9_]*', old):
@@ -113,6 +121,7 @@ def metadata(raw, name):
     if name in {'META-INF/mods.toml', 'META-INF/neoforge.mods.toml'}:
         old = tomllib.loads(raw.decode('utf-8'))
         text = raw.decode('utf-8').replace('displayName = "The Shooting Star (Demo)"', 'displayName = "流星（试玩版）"')
+        text = text.replace('displayName = "The Shooting Star"', 'displayName = "流星"')
         new = tomllib.loads(text)
         a, b = copy.deepcopy(old), copy.deepcopy(new)
         for value in a.get('mods', []):

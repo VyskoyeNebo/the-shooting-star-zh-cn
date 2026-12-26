@@ -5,16 +5,244 @@
   "translation_notice": "全部汉化由 Codex 制作。若汉化有语法问题，请找 OpenAI。",
   "source_project": "https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo",
   "summary": {
-    "snapshot_date": "2026-11-28",
-    "source_file_count": 77,
-    "published_release_labels": 32,
-    "archives_verified": 189,
-    "changed_classes_verified": 3918,
-    "jvm_text_sites_verified": 10376,
-    "output_bytes": 2118897329,
+    "snapshot_date": "2026-12-27",
+    "source_file_count": 79,
+    "published_release_labels": 34,
+    "archives_verified": 191,
+    "changed_classes_verified": 4038,
+    "jvm_text_sites_verified": 11360,
+    "output_bytes": 2191111622,
     "all_in_game_tested": false
   },
   "files": [
+    {
+      "id": 10625363,
+      "displayName": "NeoForge - 1.7.0",
+      "fileName": "the-shooting-star-demo-1.7.0-neoforge.jar",
+      "fileLength": 35875500,
+      "dateCreated": "2026-12-26T14:21:15.54Z",
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "1.21.1",
+        "NeoForge",
+        "Server"
+      ],
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/10625363",
+      "download_url": "https://edge.forgecdn.net/files/10625/363/the-shooting-star-demo-1.7.0-neoforge.jar",
+      "sha256": "ca672cd487374e6b7b4e1f772b67ed594f03b4cc2ca463a2b3fa0a9cece0f834",
+      "translated_filename": "the-shooting-star-demo-1.7.0-neoforge--cf10625363--zh_cn.jar",
+      "translated_sha256": "b818fc34c999b83359da42a6e7b7ad0c874f9c66f991534925eec29f78a8c18a",
+      "translated_size": 36106424,
+      "nodes": [
+        {
+          "path": "",
+          "languages": {
+            "assets/tss/lang/zh_cn.json": 285,
+            "assets/rimulib/lang/zh_cn.json": 87
+          },
+          "changed_classes": 60,
+          "hardcoded_replacements": 612,
+          "constant_sites": 412,
+          "jvm_tested_sites": 492,
+          "preserved_vector_title_classes": 2,
+          "original_metadata": {
+            "META-INF/mods.toml": {
+              "modLoader": "javafml",
+              "loaderVersion": "[47,)",
+              "license": "All Rights Reserved",
+              "mods": [
+                {
+                  "modId": "tss",
+                  "version": "1.7.0",
+                  "displayName": "The Shooting Star",
+                  "authors": "rimuru.dev",
+                  "displayURL": "https://www.tiktok.com/@rimuru.dev",
+                  "logoFile": "tss_icon.png",
+                  "description": "A random TV remote you found lying around. It probably does nothing... right?\n"
+                }
+              ],
+              "dependencies": {
+                "tss": [
+                  {
+                    "modId": "forge",
+                    "mandatory": true,
+                    "versionRange": "[47.1,)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "minecraft",
+                    "mandatory": true,
+                    "versionRange": "[1.20.1,1.20.2)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "rimulib",
+                    "mandatory": true,
+                    "versionRange": "[1.4.0,2.0)",
+                    "ordering": "AFTER",
+                    "side": "BOTH"
+                  }
+                ]
+              }
+            },
+            "META-INF/neoforge.mods.toml": {
+              "modLoader": "javafml",
+              "loaderVersion": "[4,)",
+              "license": "All Rights Reserved",
+              "mods": [
+                {
+                  "modId": "tss",
+                  "version": "1.7.0",
+                  "displayName": "The Shooting Star",
+                  "authors": "rimuru.dev",
+                  "displayURL": "https://www.tiktok.com/@rimuru.dev",
+                  "logoFile": "tss_icon.png",
+                  "description": "A random TV remote you found lying around. It probably does nothing... right?\n"
+                }
+              ],
+              "mixins": [
+                {
+                  "config": "tss.mc1211.mixins.json"
+                }
+              ],
+              "dependencies": {
+                "tss": [
+                  {
+                    "modId": "neoforge",
+                    "type": "required",
+                    "versionRange": "[21.1,)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "minecraft",
+                    "type": "required",
+                    "versionRange": "[1.21.1,1.21.2)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "rimulib",
+                    "type": "required",
+                    "versionRange": "[1.4.0,2.0)",
+                    "ordering": "AFTER",
+                    "side": "BOTH"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "checks_passed": true,
+      "in_game_tested": false,
+      "packaged_support": {
+        "NeoForge": [
+          "1.20.1",
+          "1.21.1"
+        ]
+      },
+      "rimulib_constraints": [
+        "[1.4.0,2.0)"
+      ],
+      "requires_fabric_api": false,
+      "translated_download_url": "https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-10625363-zh-cn/the-shooting-star-demo-1.7.0-neoforge--cf10625363--zh_cn.jar",
+      "release_tag": "cf-10625363-zh-cn"
+    },
+    {
+      "id": 10625351,
+      "displayName": "Forge - 1.7.0",
+      "fileName": "the-shooting-star-demo-1.7.0-forge.jar",
+      "fileLength": 35876986,
+      "dateCreated": "2026-12-26T14:20:40.473Z",
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "1.21.1",
+        "Server"
+      ],
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo/files/10625351",
+      "download_url": "https://edge.forgecdn.net/files/10625/351/the-shooting-star-demo-1.7.0-forge.jar",
+      "sha256": "2f7f688b9e2c13e917321b3ac0d723aa548b29a5c649411d7b41aeebf4fcf60a",
+      "translated_filename": "the-shooting-star-demo-1.7.0-forge--cf10625351--zh_cn.jar",
+      "translated_sha256": "1880512f97456c031e605e511abf64252f3ed6c91116fd7059d50cffe981cadf",
+      "translated_size": 36107869,
+      "nodes": [
+        {
+          "path": "",
+          "languages": {
+            "assets/tss/lang/zh_cn.json": 285,
+            "assets/rimulib/lang/zh_cn.json": 87
+          },
+          "changed_classes": 60,
+          "hardcoded_replacements": 612,
+          "constant_sites": 412,
+          "jvm_tested_sites": 492,
+          "preserved_vector_title_classes": 2,
+          "original_metadata": {
+            "META-INF/mods.toml": {
+              "modLoader": "javafml",
+              "loaderVersion": "[47,)",
+              "license": "All Rights Reserved",
+              "mods": [
+                {
+                  "modId": "tss",
+                  "version": "1.7.0",
+                  "displayName": "The Shooting Star",
+                  "authors": "rimuru.dev",
+                  "displayURL": "https://www.tiktok.com/@rimuru.dev",
+                  "logoFile": "tss_icon.png",
+                  "description": "A random TV remote you found lying around. It probably does nothing... right?\n"
+                }
+              ],
+              "dependencies": {
+                "tss": [
+                  {
+                    "modId": "forge",
+                    "mandatory": true,
+                    "versionRange": "[47.1,)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "minecraft",
+                    "mandatory": true,
+                    "versionRange": "[1.20.1,1.20.2),[1.21.1,1.21.2)",
+                    "ordering": "NONE",
+                    "side": "BOTH"
+                  },
+                  {
+                    "modId": "rimulib",
+                    "mandatory": true,
+                    "versionRange": "[1.4.0,2.0)",
+                    "ordering": "AFTER",
+                    "side": "BOTH"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "checks_passed": true,
+      "in_game_tested": false,
+      "packaged_support": {
+        "Forge": [
+          "1.20.1",
+          "1.21.1"
+        ]
+      },
+      "rimulib_constraints": [
+        "[1.4.0,2.0)"
+      ],
+      "requires_fabric_api": false,
+      "translated_download_url": "https://github.com/VyskoyeNebo/the-shooting-star-zh-cn/releases/download/cf-10625351-zh-cn/the-shooting-star-demo-1.7.0-forge--cf10625351--zh_cn.jar",
+      "release_tag": "cf-10625351-zh-cn"
+    },
     {
       "id": 9857953,
       "displayName": "1.6.1 [Fabric]",
